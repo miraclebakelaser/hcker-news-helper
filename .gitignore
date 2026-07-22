@@ -1,0 +1,9 @@
+node_modules/
+release/
+.wxt/
+.output/
+.safari-desktop-extension/
+.safari-ios-extension/
+.tmp/
+test-results/
+playwright-report/
